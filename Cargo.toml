@@ -1,0 +1,17 @@
+[package]
+name = "mc-launcher"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dirs = "7"
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+open = "5"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde_json = "1"
+sha1 = "0.10"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+[profile.release]
+strip = true
+lto = true
